@@ -11,17 +11,17 @@
 <p align="center">
   <a href="https://github.com/Ridwan155-Akasake?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Repos-1a73e8?style=for-the-badge&logo=github&logoColor=white" /></a>
   <!-- TODO: replace with your real LinkedIn URL -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ridwan-sharif-689a49247/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <!-- TODO: replace with your preferred contact email, or remove this badge -->
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:ridwansharif155@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
 ## 👋 About Me
 
-I'm Ridwan — an IT professional based in **Irving, Texas**, working in
-data-center / GPU-server operations and **actively transitioning toward network
+I'm Ridwan — an IT professional based in **DFW, Texas**, working in
+GPU-server refurbishment center and **actively transitioning toward network
 engineering**. I like systems where the physical layer (cables, racks,
 firmware) meets the logical layer (routing, APIs, data) — the kind of work
 that demands you understand both.
@@ -104,16 +104,22 @@ projects, résumé, and contact.
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ridwan155-Akasake&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ridwan155-Akasake&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="170" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Ridwan155-Akasake&theme=tokyonight&hide_border=true" alt="GitHub streak" height="170" />
 </p>
 
 ---
+## 🗺️ Quest Log
 
+| Quest                                    | Status             |
+| ---------------------------------------- | ------------------ |
+| Make a portfolio Website                 | Done               |
+| Build a strong GitHub profile            | In progress        |
+| Improve Linux troubleshooting skills     | Active             |
+| Build a home/networking lab              | In progress        |
+| Earn first IT/networking certification   | In progress        |
+| Land my first freelancing client         | Active             |
+| Looking for a new Opportunities          | Active             |
+| Move toward Networking, or cybersecurity | Long-term campaign |
 ## 🎯 What I'm Looking For
 
 I'm looking for **network engineering** and **IT infrastructure** roles where I
