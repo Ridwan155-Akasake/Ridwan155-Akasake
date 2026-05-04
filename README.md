@@ -5,7 +5,7 @@
 
 <p align="center">
   <em>IT professional · Aspiring Network Engineer · Builder of end-to-end systems</em><br/>
-  <strong>Irving, Texas, USA</strong>
+  <strong>DFW, Texas, USA</strong>
 </p>
 
 <p align="center">
@@ -53,7 +53,7 @@ traces exactly *why*.
 `C++ · Python · Node.js · MongoDB · scikit-learn · CatBoost · IoT`
 
 <!-- TODO: when your portfolio site goes live, swap the placeholder URL below -->
-### [`portfolio-web`](https://github.com/Ridwan155-Akasake) (in progress)
+### [`portfolio-web`](https://github.com/Ridwan155-Akasake)
 Personal portfolio site — **Next.js + Tailwind**, dark-mode toggle,
 animated UI, deploys to Vercel with a custom domain. A live home for
 projects, résumé, and contact.
@@ -124,10 +124,10 @@ on the systems / automation side too.
 If that overlaps with your team, I'd love to hear from you.
 
 <!-- TODO: replace with real contact details -->
-- 📧 **Email:** `YOUR-EMAIL@example.com`
-- 💼 **LinkedIn:** [linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/)
-- 🌐 **Portfolio:** *coming soon*
-- 📍 **Based in:** Irving, Texas (open to hybrid / on-site in DFW; remote case-by-case)
+- 📧 **Email:** ridwansharif@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/ridwan-sharif](https://www.linkedin.com/in/ridwan-sharif-689a49247/)
+- 🌐 **Portfolio:** [ridwansharif.com](ridwansharif.com)
+- 📍 **Based in:** DFW, Texas (open to hybrid / on-site in DFW; remote case-by-case)
 
 ---
 
