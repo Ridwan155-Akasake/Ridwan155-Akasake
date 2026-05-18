@@ -10,9 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Ridwan155-Akasake?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Repos-1a73e8?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <!-- TODO: replace with your real LinkedIn URL -->
   <a href="https://www.linkedin.com/in/ridwan-sharif-689a49247/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <!-- TODO: replace with your preferred contact email, or remove this badge -->
   <a href="mailto:ridwansharif155@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -31,7 +29,7 @@ My background mixes hands-on infrastructure with engineering research:
 - 🛠️ **IT operations:** day-to-day server / GPU / data-center work — hardware
   imaging, troubleshooting, on-floor remediation.
 - 🌐 **Networking focus:** building toward CCNA-level competence on real
-  switching, routing, VLANs, and IP services. <!-- TODO: list your specific certs / coursework -->
+  switching, routing, VLANs, and IP services.
 - 🧪 **Research engineering:** undergraduate capstone on IoT + machine-learning
   blood-pressure estimation, with a published conference paper documenting
   what I built and why a low-cost sensor wasn't enough.
@@ -43,6 +41,13 @@ the deployed API — rather than touching one layer in isolation.
 
 ## 📌 Featured Projects
 
+### [`HomeNetworkLab`](https://github.com/Ridwan155-Akasake/HomeNetworkLab) ⭐
+**Self-hosted home network infrastructure** — a real, daily-use homelab built on a repurposed headless Kali Linux server. Runs a full Docker Compose stack: Pi-hole + Unbound for private recursive DNS, WireGuard VPN for encrypted remote access, Plex for media, Samba for LAN file sharing, Ntfy for push notifications (SSH login alerts via PAM), SearXNG for private self-hosted search, and Claude Code with MCP tool integrations. Every service sits on an isolated Docker bridge network with static IPs. Documented phase by phase — architecture decisions, real configs, and troubleshooting logs.
+
+`Kali Linux · Docker · WireGuard · Pi-hole · Unbound · Samba · Plex · Ntfy · SearXNG · Bash · Networking`
+
+---
+
 ### [`cuffless-bp-estimation`](https://github.com/Ridwan155-Akasake/cuffless-bp-estimation) ⭐
 **Cuffless Blood-Pressure Estimation System** — undergraduate capstone.
 End-to-end IoT + ML pipeline (ESP32 + MAX30102 → Node/Express + MongoDB
@@ -51,15 +56,6 @@ conference paper. The honest finding: commodity PPG sensors plateau at
 **MAE ≈ 9 mmHg, R² ≈ 0.24** — short of the clinical bar — and the paper
 traces exactly *why*.
 `C++ · Python · Node.js · MongoDB · scikit-learn · CatBoost · IoT`
-
-<!-- TODO: when your portfolio site goes live, swap the placeholder URL below -->
-### [`portfolio-web`](https://github.com/Ridwan155-Akasake)
-Personal portfolio site — **Next.js + Tailwind**, dark-mode toggle,
-animated UI, deploys to Vercel with a custom domain. A live home for
-projects, résumé, and contact.
-`Next.js · TypeScript · Tailwind · Vercel`
-
-<!-- Add more pinned projects here as they come online. -->
 
 ---
 
@@ -120,6 +116,7 @@ projects, résumé, and contact.
 | Land my first freelancing client         | Active             |
 | Looking for a new Opportunities          | Active             |
 | Move toward Networking, or cybersecurity | Long-term campaign |
+
 ## 🎯 What I'm Looking For
 
 I'm looking for **network engineering** and **IT infrastructure** roles where I
@@ -129,8 +126,7 @@ on the systems / automation side too.
 
 If that overlaps with your team, I'd love to hear from you.
 
-<!-- TODO: replace with real contact details -->
-- 📧 **Email:** ridwansharif@gmail.com
+- 📧 **Email:** ridwansharif155@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/ridwan-sharif](https://www.linkedin.com/in/ridwan-sharif-689a49247/)
 - 🌐 **Portfolio:** [ridwansharif.com](ridwansharif.com)
 - 📍 **Based in:** DFW, Texas (open to hybrid / on-site in DFW; remote case-by-case)
